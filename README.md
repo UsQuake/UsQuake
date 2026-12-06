@@ -4,7 +4,7 @@ I study how system is *✏️ represented*, *🤝 communicated*, *💯 tested*, 
 
 ### 😆 I'm interested in:
 
-- how to make system learn to 🗑️ abstract rules.
+- how to make system learn to 🗑️ abstract rules in coherency.
   + like, [👆 attention-mechanism](https://gist.github.com/UsQuake/0ee8f92d03d5d8615e9d917e05154f1d).
 - how to make system learn to 🎲 model with the abstracted rules.
   + like, [🔁 ***self-supervised learning***](https://www.youtube.com/watch?v=AfqWt1rk7TE).

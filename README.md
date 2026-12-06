@@ -4,15 +4,15 @@ I study how system is *✏️ represented*, *🤝 communicated*, *💯 tested*, 
 
 ### 😆 I'm interested in:
 
-- how to make system learn 🗑️ to abstract rules.
-  + like, [👆 **attention-mechanism**](https://gist.github.com/UsQuake/0ee8f92d03d5d8615e9d917e05154f1d).
-- how to make system learn 🎲 miniaturized model.
+- how to make system learn to 🗑️ abstract rules.
+  + like, [👆 *attention-mechanism*](https://gist.github.com/UsQuake/0ee8f92d03d5d8615e9d917e05154f1d).
+- how to make system learn to 🎲 model with the abstracted rules.
   + like, [🔁 ***self-supervised learning***](https://www.youtube.com/watch?v=AfqWt1rk7TE).
-- how to make system to represent model intuitively.
-  + like, [🎨 **computer vision & graphics**](https://github.com/UsQuake/rt-in-1-week_rs).
-- how to make system (﹙˓ 📶 ˒﹚) to get feedbacks.  
-  + like, [🎛️ **instrumentations**](https://protobuf.dev/)
-- how to make system 🔧 build rule & fix itself.
+- how to make system to represent the model intuitively.
+  + like, [🎨 *computer vision & graphics*](https://github.com/UsQuake/rt-in-1-week_rs).
+- how to make system (﹙˓ 📶 ˒﹚) to get feedbacks from the representations.  
+  + like, [🎛️ *instrumentations*](https://gist.github.com/UsQuake/121239ded294bd45cbd57e51a44014fa).
+- how to make system 🔧 build rule from the feedbacks.
   + like, [kleene's *📌 fix-point* theorem](https://ropas.snu.ac.kr/~kwang/520/readings/absint/Cousot-JLC-1992.pdf)
 
 

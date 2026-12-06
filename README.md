@@ -5,14 +5,14 @@ I study how system is *✏️ represented*, *🤝 communicated*, *💯 tested*, 
 ### 😆 I'm interested in:
 
 - how to make system learn 🗑️ abstraction & forgetting.
-  + like, [♻ **garbage collection**](https://shipilev.net/jvm/diy-gc/)
+  + like, [♻ **attention-mechanism**](https://gist.github.com/UsQuake/0ee8f92d03d5d8615e9d917e05154f1d).
 - how to make system learn 🎲 miniaturized model.
   + like, [🔁 ***self-supervised learning***](https://www.youtube.com/watch?v=AfqWt1rk7TE).
 - how to make system to represent model intuitively.
   + like, [🎨 **computer vision & graphics**](https://github.com/UsQuake/rt-in-1-week_rs).
 - how to make system (﹙˓ 📶 ˒﹚) to get feedbacks.  
   + like, [🎛️ **instrumentations**](https://protobuf.dev/)
-- how to make system 🔧 & 📌 to verify & fix itself.
+- how to make system 🔧 build rule & fix itself.
   + like, [kleene's *📌 fix-point* theorem](https://ropas.snu.ac.kr/~kwang/520/readings/absint/Cousot-JLC-1992.pdf)
 
 

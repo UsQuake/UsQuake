@@ -9,7 +9,7 @@ I study how system is *✏️ represented*, *🤝 communicated*, *💯 tested*, 
 - how to make system learn 🎲 miniaturized model.
   + like, [🔁 ***self-supervised learning***](https://www.youtube.com/watch?v=AfqWt1rk7TE).
 - how to make system to represent model intuitively.
-  + like, [🎨 **computer vision & graphics**](https://www.youtube.com/watch?v=AfqWt1rk7TE)
+  + like, [🎨 **computer vision & graphics**](https://github.com/UsQuake/rt-in-1-week_rs).
 - how to make system (﹙˓ 📶 ˒﹚) to get feedbacks.  
   + like, [**fuzzing**](https://protobuf.dev/)
 - how to make system 🔧 & 📌 to verify & fix itself.

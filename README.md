@@ -11,7 +11,7 @@ I study how system is *✏️ represented*, *🤝 communicated*, *💯 tested*, 
 - how to make system to represent model intuitively.
   + like, [🎨 **computer vision & graphics**](https://github.com/UsQuake/rt-in-1-week_rs).
 - how to make system (﹙˓ 📶 ˒﹚) to get feedbacks.  
-  + like, [**fuzzing**](https://protobuf.dev/)
+  + like, [🎛️ **instrumentations**](https://protobuf.dev/)
 - how to make system 🔧 & 📌 to verify & fix itself.
   + like, [kleene's *📌 fix-point* theorem](https://ropas.snu.ac.kr/~kwang/520/readings/absint/Cousot-JLC-1992.pdf)
 

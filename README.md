@@ -18,13 +18,13 @@ I study how system is *✏️ represented*, *🤝 communicated*, *💯 tested*, 
 
 ### 🤔 I'm currently focusing on:
 
-I'm researching ***software engineering based on intuitive model checking.***:
+I'm researching ***intuitive model checking***:
 
- - Mining data to analyze any types of computers.
-   + [Analyzers](https://ropas.snu.ac.kr/~kwang/520/readings/absint/Cousot-JLC-1992.pdf).
-   + [Fuzzers](https://github.com/UsQuake/why_wasm_compiler_fuzzing_hard).
+ - Mining & analyzing data of any computers.
+   + [Static analysis](https://ropas.snu.ac.kr/~kwang/520/readings/absint/Cousot-JLC-1992.pdf).
+   + [Dynamic analysis](https://github.com/UsQuake/why_wasm_compiler_fuzzing_hard).
      
- - Modeling and refining physical hardware. 
+ - Modeling physical hardware. 
    + [SE for quantum abstraction](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphaqubit-quantum-error-correction/).
    + [ML to model physical rules](https://www.worldlabs.ai/).
 

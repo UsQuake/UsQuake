@@ -13,7 +13,7 @@ I study how system is *✏️ represented*, *🤝 communicated*, *💯 tested*, 
 - how to make system (﹙˓ 📶 ˒﹚) to get feedbacks from the representations.  
   + like, [🎛️ *instrumentations* to collect dataset](https://gist.github.com/UsQuake/121239ded294bd45cbd57e51a44014fa).
 - how to make system 🔧 build rule from the feedbacks.
-  + like, [kleene's *📌 fix-point* theorem](https://ropas.snu.ac.kr/~kwang/520/readings/absint/Cousot-JLC-1992.pdf)
+  + like, [🔧 *analytic contribution* on open-source](https://bugzilla.kernel.org/show_bug.cgi?id=221274).
 
 
 

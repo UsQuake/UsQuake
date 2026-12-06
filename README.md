@@ -4,8 +4,8 @@ I study how system is *✏️ represented*, *🤝 communicated*, *💯 tested*, 
 
 ### 😆 I'm interested in:
 
-- how to make system learn 🗑️ abstraction & forgetting.
-  + like, [♻ **attention-mechanism**](https://gist.github.com/UsQuake/0ee8f92d03d5d8615e9d917e05154f1d).
+- how to make system learn 🗑️ to abstract rules.
+  + like, [👆 **attention-mechanism**](https://gist.github.com/UsQuake/0ee8f92d03d5d8615e9d917e05154f1d).
 - how to make system learn 🎲 miniaturized model.
   + like, [🔁 ***self-supervised learning***](https://www.youtube.com/watch?v=AfqWt1rk7TE).
 - how to make system to represent model intuitively.

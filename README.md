@@ -16,9 +16,7 @@ I study how system is *✏️ represented*, *🤝 communicated*, *💯 tested*, 
   + like, [***🤖 turing-complete*** world models](https://ai.meta.com/vjepa/).
 
 
-### 🤔 I'm currently focusing on:
-
-I'm researching ***intuitive model checking***:
+### 🤔 I'm researching : intuitive model checking
 
  - Mining & analyzing data of any computers.
    + [Static analysis](https://ropas.snu.ac.kr/~kwang/520/readings/absint/Cousot-JLC-1992.pdf).

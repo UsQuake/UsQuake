@@ -18,9 +18,9 @@ I study how system is *✏️ represented*, *🤝 communicated*, *💯 tested*, 
 
 ### 🤔 I'm currently focusing on:
 
-I'm researching ***software engineering over hardware stack.***:
+I'm researching ***software engineering based on intuitive model checking.***:
 
- - Mining data to analyze any types of computers(software & hardware).
+ - Mining data to analyze any types of computers.
    + [Analyzers](https://ropas.snu.ac.kr/~kwang/520/readings/absint/Cousot-JLC-1992.pdf).
    + [Fuzzers](https://github.com/UsQuake/why_wasm_compiler_fuzzing_hard).
      

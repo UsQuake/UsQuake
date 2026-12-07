@@ -11,7 +11,7 @@ I studied program checking based on *intuition*.
 - how to make system to represent the model intuitively.
   + like, [🎨 computer vision & graphics](https://github.com/UsQuake/rt-in-1-week_rs).
 - how to make system (﹙˓ 📶 ˒﹚) to get feedbacks from the representations.  
-  + like, [🎛️ *instrumentations* to collect dataset](https://gist.github.com/UsQuake/121239ded294bd45cbd57e51a44014fa).
+  + like, [🎛️ *instrumentations* to collect dataset](https://github.com/UsQuake/gfxreconstruct-instrumented/tree/instrumentation).
 - how to make system 🔧 build rule from the feedbacks.
   + like, [🔧 *analytic contribution* on open-source](https://bugzilla.kernel.org/show_bug.cgi?id=221274).
 

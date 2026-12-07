@@ -20,7 +20,7 @@ I studied program checking based on *intuition*.
 ### 🤔 I'm researching : intuitive model checking
 
  - Mining & analyzing data of any computers.
-   + [Static analysis](https://ropas.snu.ac.kr/~kwang/520/readings/absint/Cousot-JLC-1992.pdf).
+   + [Static analysis](https://leanprover-community.github.io/mathematics_in_lean/index.html?fbclid=IwY2xjawWC4UxleHRuA2FlbQIxMABwZG9mBXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR_JybHvDOhhpyBC8OeFEgGqiQZEn4QqO4WOu5hP-ZM_74-cLiLrdKn2vJsAJg_aem_FT51ECDJDRUF_rfPVwk7Gg).
    + [Dynamic analysis](https://github.com/UsQuake/why_wasm_compiler_fuzzing_hard).
      
  - Modeling physical hardware. 

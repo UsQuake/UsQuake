@@ -26,5 +26,5 @@ I studied program checking based on *intuition*.
  - Modeling physical hardware. 
    + [SE for quantum abstraction](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphaqubit-quantum-error-correction/).
    + [ML to model physical rules](https://www.worldlabs.ai/).
-   + [Modeled simulation of SSD](https://youtu.be/irjFI32IIcs?si=ar5rVhhqmmv4ZkQ3).
+   + [Simulation of SSD](https://youtu.be/irjFI32IIcs?si=ar5rVhhqmmv4ZkQ3).
 

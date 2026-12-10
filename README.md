@@ -20,6 +20,7 @@ I explore program checking grounded in *intuition*.
 - Mining & analyzing data across computing systems.
   + [Static analysis](https://leanprover-community.github.io/mathematics_in_lean/index.html).
   + [Dynamic analysis](https://github.com/UsQuake/why_wasm_compiler_fuzzing_hard).
+  + [Clockwise analysis](https://www.youtube.com/watch?v=Mc9PHZ3H36M).
 
 - Modeling physical hardware.
   + [SE for quantum abstraction](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphaqubit-quantum-error-correction/).

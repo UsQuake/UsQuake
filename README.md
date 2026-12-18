@@ -18,7 +18,7 @@ I explore program checking grounded in *intuition*.
 ### 🤔 I'm researching: intuitive model checking
 
 - Mining & analyzing data across computing systems.
-  + [Static analysis](https://leanprover-community.github.io/mathematics_in_lean/index.html).
+  + [Static analysis](https://github.com/wellecks/lean-tutorial).
   + [Dynamic analysis](https://github.com/UsQuake/why_wasm_compiler_fuzzing_hard).
   + [Clockwise analysis](https://www.youtube.com/watch?v=Mc9PHZ3H36M).
 
